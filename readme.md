@@ -18,7 +18,7 @@ I'm a full-stack developer who enjoys working across the whole stack — from cr
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,spring,nodejs,js,html,css,mysql,postgres,mongodb,docker,git,idea,vscode" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,c,spring,nodejs,js,html,css,mysql,postgres,mongodb,docker" alt="Skills" />
 </p>
 
 <details>
